@@ -1,0 +1,8 @@
+# teams_dispatcher.list - Microsoft's three Direct Routing FQDNs, tried
+# in priority order. Microsoft's own Azure DNS handles geographic
+# failover between these for you - this dispatcher set is for Kamailio's
+# own outbound retry logic if one is temporarily unreachable.
+
+1 sip:sip.pstnhub.microsoft.com:5061;transport=tls 0 0 weight=100
+1 sip:sip2.pstnhub.microsoft.com:5061;transport=tls 0 1 weight=0
+1 sip:sip3.pstnhub.microsoft.com:5061;transport=tls 0 2 weight=0
