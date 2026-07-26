@@ -1,5 +1,8 @@
 # teams-sip-bridge
 
+![License](https://img.shields.io/github/license/Param-Cloudtelecom/teams-sip-bridge) ![Top Language](https://img.shields.io/github/languages/top/Param-Cloudtelecom/teams-sip-bridge) ![Last Commit](https://img.shields.io/github/last-commit/Param-Cloudtelecom/teams-sip-bridge)
+
+
 Bridges **Microsoft Teams Direct Routing** to an on-prem/Cloud PBX SIP
 core — lets Teams users make and receive PSTN calls through an existing
 FreeSWITCH/Kamailio deployment instead of (or alongside) Microsoft
